@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DULCE FRUIT'S | Frutas y Verduras Frescas</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+
+<!-- ==================== NAVBAR ==================== -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+<i class="fa-solid fa-leaf"></i>
+DULCE FRUIT'S
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+
+<a class="nav-link" href="#inicio">Inicio</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="#nosotros">Nosotros</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="#productos">Productos</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="#servicios">Servicios</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="#ubicacion">Ubicación</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="#contacto">Contacto</a>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="carrito-icono">
+    <button class="btn btn-warning" data-bs-toggle="offcanvas" data-bs-target="#carrito">
+        🛒 Carrito
+        <span class="badge bg-danger" id="cantidadCarrito">0</span>
+    </button>
+</div>
+
+</nav>
+
+<!-- ==================== BANNER ==================== -->
+
+<section class="banner d-flex align-items-center text-center text-white" id="inicio">
+
+<div class="container">
+
+<h1 class="display-3 fw-bold">
+
+Frutas y Verduras Frescas
+
+</h1>
+
+<p class="lead">
+
+Calidad • Frescura • Excelente Servicio
+
+</p>
+
+<a href="#productos" class="btn btn-warning btn-lg mt-3">
+
+Ver Productos
+
+</a>
+
+<a href="#contacto" class="btn btn-light btn-lg mt-3">
+
+Contáctanos
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ==================== NOSOTROS ==================== -->
+
+<section id="nosotros" class="py-5">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<img src="imagenes/Logo.png" class="img-fluid rounded shadow">
+
+</div>
+
+<div class="col-lg-6">
+
+<h2 class="text-success">
+
+¿Quiénes Somos?
+
+</h2>
+
+<p>
+
+DULCE FRUIT'S es una verdulería dedicada a ofrecer frutas y verduras frescas con la mejor calidad.
+
+Trabajamos todos los días para brindar un excelente servicio al cliente y entregas express en La Rita y Guápiles.
+
+</p>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<h4>Misión</h4>
+
+<p>
+
+Ofrecer productos frescos con atención personalizada.
+
+</p>
+
+</div>
+
+<div class="col-md-6">
+
+<h4>Visión</h4>
+
+<p>
+
+Ser la verdulería líder de la zona por calidad y servicio.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==================== PRODUCTOS ==================== -->
+
+<section id="productos" class="py-5 bg-light">
+
+<div class="container">
+
+<h2 class="text-center text-success fw-bold mb-5">
+
+Nuestros Productos
+
+</h2>
+
+<p class="text-center mb-5">
+
+Trabajamos con frutas y verduras frescas todos los días.
+
+</p>
+
+<div class="row g-4">
+
+<!-- Producto -->
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card h-100 shadow">
+
+<img src="imagenes/Manzana.png" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h4>🍎 Manzana</h4>
+
+<p>Fresca y deliciosa.</p>
+
+<h5>₡800 kg</h5>
+
+<button
+class="btn btn-success comprar"
+data-producto="Manzana"
+data-precio="800">
+
+Comprar
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Producto -->
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card h-100 shadow">
+
+<img src="imagenes/Banano.png" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h4>🍌 Banano</h4>
+
+<p>Natural y dulce.</p>
+
+<h5>₡700 kg</h5>
+
+<button
+class="btn btn-success comprar"
+data-producto="Banano"
+data-precio="700">
+
+Comprar
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Producto -->
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card h-100 shadow">
+
+<img src="imagenes/Piña.png" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h4>🍍 Piña</h4>
+
+<p>Muy jugosa.</p>
+
+<h5>₡1200  kg</h5>
+
+<button
+class="btn btn-success comprar"
+data-producto="Piña"
+data-precio="1200">
+
+Comprar
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Producto -->
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card h-100 shadow">
+
+<img src="imagenes/sandia.png" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h4>🍉 Sandía</h4>
+
+<p>Ideal para refrescarse.</p>
+
+<h5>₡3500  kg</h5>
+
+<button
+class="btn btn-success comprar"
+data-producto="Sandia"
+data-precio="3500">
+
+Comprar
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SEGUNDA FILA -->
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card h-100 shadow">
+
+<img src="imagenes/lechuga.png" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h4>🥬 Lechuga</h4>
+
+<p>Recién cosechada.</p>
+
+<h5>₡600  kg</h5>
+
+<button
+class="btn btn-success comprar"
+data-producto="Lechuga"
+data-precio="600">
+
+Comprar
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card h-100 shadow">
+
+<img src="imagenes/tomate.png" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h4>🍅 Tomate</h4>
+
+<p>Excelente calidad.</p>
+
+<h5>₡900 kg</h5>
+
+<button
+class="btn btn-success comprar"
+data-producto="Tomate"
+data-precio="900">
+
+Comprar
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card h-100 shadow">
+
+<img src="imagenes/zanahoria.png" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h4>🥕 Zanahoria</h4>
+
+<p>Directo del agricultor.</p>
+
+<h5>₡700 kg</h5>
+
+<button
+class="btn btn-success comprar"
+data-producto="Zanahoria"
+data-precio="700">
+
+Comprar
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card h-100 shadow">
+
+<img src="imagenes/papaa.png" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h4>🥔 Papa</h4>
+
+<p>Perfecta para cualquier comida.</p>
+
+<h5>₡800 kg</h5>
+
+<button
+class="btn btn-success comprar"
+data-producto="Papa"
+data-precio="800">
+
+Comprar
+
+</button>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==================== SERVICIOS ==================== -->
+
+<section id="servicios" class="py-5">
+
+<div class="container">
+
+<h2 class="text-center text-success mb-5">
+
+Nuestros Servicios
+
+</h2>
+
+<div class="row">
+
+<div class="col-md-4 text-center">
+
+<i class="fa-solid fa-truck-fast fa-4x text-success mb-3"></i>
+
+<h4>Express</h4>
+
+<p>
+
+Entregamos tus compras hasta la puerta de tu casa.
+
+</p>
+
+</div>
+
+<div class="col-md-4 text-center">
+
+<i class="fa-solid fa-headset fa-4x text-success mb-3"></i>
+
+<h4>Servicio al Cliente</h4>
+
+<p>
+
+Siempre estamos listos para ayudarte.
+
+</p>
+
+</div>
+
+<div class="col-md-4 text-center">
+
+<i class="fa-solid fa-seedling fa-4x text-success mb-3"></i>
+
+<h4>Productos Frescos</h4>
+
+<p>
+
+Recibimos mercadería fresca todos los días.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==================== UBICACION ==================== -->
+
+<section id="ubicacion" class="bg-light py-5">
+
+<div class="container text-center">
+
+<h2 class="text-success">
+
+Nuestras Sucursales
+
+</h2>
+
+<p>
+
+📍 La Rita
+
+</p>
+
+<p>
+
+📍 Guápiles
+
+</p>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3926.520519946267!2d-83.78944222520325!3d10.21953708989739!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa0b86bbaad3749%3A0x337cff07bd71c584!2zVkVSRFVMRVLDjUEgRFVMQ0UgRlJVSVTigJlT!5e0!3m2!1ses-419!2scr!4v1782629100225!5m2!1ses-419!2scr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"referrerpolicy="strict-origin-when-cross-origin">
+
+</iframe>
+
+</div>
+
+</section>
+
+<!-- ==================== CONTACTO ==================== -->
+
+<section id="contacto" class="py-5">
+
+<div class="container">
+
+<h2 class="text-center text-success">
+
+Contáctanos
+
+</h2>
+
+<form action="https://formsubmit.co/justingutierrez1227@gmail.com" method="POST">
+
+<input type="hidden" name="_subject" value="Nuevo mensaje desde DULCE FRUIT'S">
+
+<input type="hidden" name="_captcha" value="false">
+
+<input type="hidden" name="_template" value="table">
+
+<input type="hidden" name="_next" value="gracias.html">
+
+<div class="mb-3">
+
+<input type="text" class="form-control" name="Nombre" placeholder="Nombre" required>
+
+</div>
+
+<div class="mb-3">
+
+<input type="email" class="form-control" name="Correo" placeholder="Correo" required>
+
+</div>
+
+<div class="mb-3">
+
+<textarea class="form-control" rows="5" name="Mensaje" placeholder="Mensaje"></textarea>
+
+</div>
+
+<button class="btn btn-success w-100">
+
+Enviar Mensaje
+
+</button>
+
+</form>
+
+
+
+</div>
+</section>
+
+<!-- ==================== WHATSAPP ==================== -->
+
+<a href="https://wa.me/50661732122" class="whatsapp">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+<!-- ==================== FOOTER ==================== -->
+
+<footer class="bg-success text-white text-center p-4">
+
+<h4>DULCE FRUIT'S</h4>
+
+<p>
+
+La Rita • Guápiles
+
+</p>
+
+<p>
+
+© 2026 Todos los derechos reservados.
+
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/script.js"></script>
+
+<!-- ===================== CARRITO ===================== -->
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="carrito">
+
+<div class="offcanvas-header">
+
+<h4>🛒 Mi Carrito</h4>
+
+<button class="btn-close" data-bs-dismiss="offcanvas"></button>
+
+</div>
+
+<div class="offcanvas-body">
+
+<div id="listaCarrito"></div>
+
+<hr>
+
+<h5>
+
+Total: ₡<span id="total">0</span>
+
+</h5>
+
+<button class="btn btn-success w-100 mt-3" id="vaciar">
+
+Vaciar carrito
+
+</button>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,388 @@
+
+/* ==========================================
+   DULCE FRUIT'S
+   Hoja de estilos principal
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+    background:#f8f9fa;
+    color:#333;
+}
+
+/* NAVBAR */
+
+.navbar{
+    transition:0.4s;
+}
+
+.navbar-brand{
+    font-size:28px;
+    letter-spacing:1px;
+}
+
+.nav-link{
+    font-size:17px;
+    margin-left:10px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+/* BANNER */
+
+.banner{
+
+    width:100%;
+    min-height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("../img/banner.jpg");
+
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+}
+
+.banner h1{
+
+    font-size:65px;
+    font-weight:bold;
+    animation:aparecer 1.5s;
+
+}
+
+.banner p{
+
+    font-size:25px;
+    margin-top:15px;
+
+}
+
+.banner .btn{
+
+    margin:10px;
+    padding:15px 35px;
+    border-radius:30px;
+    font-size:18px;
+
+}
+
+/* TITULOS */
+
+h2{
+
+    font-weight:bold;
+    margin-bottom:25px;
+
+}
+
+/* SECCION NOSOTROS */
+
+#nosotros img{
+
+    border-radius:15px;
+
+}
+
+#nosotros p{
+
+    text-align:justify;
+    line-height:30px;
+
+}
+
+/* TARJETAS */
+
+.card{
+
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(0,0,0,.2);
+
+}
+
+.card img{
+
+    height:250px;
+    object-fit:cover;
+
+}
+
+.card h4{
+
+    color:#198754;
+
+}
+
+.card h5{
+
+    color:#dc3545;
+    margin:15px 0;
+
+}
+
+/* BOTONES */
+
+.btn-success{
+
+    border-radius:30px;
+
+}
+
+.btn-success:hover{
+
+    background:#157347;
+
+}
+
+/* SERVICIOS */
+
+#servicios{
+
+    background:white;
+
+}
+
+#servicios i{
+
+    transition:.4s;
+
+}
+
+#servicios i:hover{
+
+    transform:scale(1.2);
+
+}
+
+/* UBICACION */
+
+iframe{
+
+    border-radius:15px;
+    margin-top:25px;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+/* FORMULARIO */
+
+form{
+
+    max-width:700px;
+    margin:auto;
+
+}
+
+.form-control{
+
+    border-radius:15px;
+    padding:15px;
+
+}
+
+textarea{
+
+    resize:none;
+
+}
+
+/* FOOTER */
+
+footer{
+
+    margin-top:50px;
+
+}
+
+footer h4{
+
+    font-weight:bold;
+
+}
+
+/* BOTON WHATSAPP */
+
+.whatsapp{
+
+    position:fixed;
+
+    width:65px;
+    height:65px;
+
+    right:25px;
+    bottom:25px;
+
+    background:#25D366;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    font-size:38px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+    transition:.4s;
+
+    z-index:999;
+
+}
+
+.whatsapp:hover{
+
+    transform:scale(1.15);
+
+    color:white;
+
+}
+
+/* ANIMACIONES */
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:991px){
+
+.banner h1{
+
+font-size:45px;
+
+}
+
+.banner p{
+
+font-size:20px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.banner{
+
+text-align:center;
+
+padding:40px;
+
+}
+
+.banner h1{
+
+font-size:35px;
+
+}
+
+.banner p{
+
+font-size:18px;
+
+}
+
+.card img{
+
+height:220px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.navbar-brand{
+
+font-size:22px;
+
+}
+
+.banner h1{
+
+font-size:30px;
+
+}
+
+.banner .btn{
+
+display:block;
+
+margin:auto;
+margin-top:15px;
+
+}
+
+.whatsapp{
+
+width:60px;
+height:60px;
+font-size:34px;
+
+}
+
+}
+
+/*========== CARRITO ==========*/
+
+#contenidoCarrito{
+
+max-height:500px;
+
+overflow-y:auto;
+
+}
+
+#contenidoCarrito .border{
+
+background:white;
+
+}
+
+.dark-mode #contenidoCarrito .border{
+
+background:#2b2b2b;
+
+color:white;
+
+}
